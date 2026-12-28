@@ -1,0 +1,16 @@
+# Installed packages
+node_modules/
+
+# Built website
+dist/
+
+# Secrets. Only .env.example is shared.
+.env
+.env.*
+!.env.example
+
+# Vercel, editor and system files
+.vercel/
+.vscode/
+.DS_Store
+*.log
